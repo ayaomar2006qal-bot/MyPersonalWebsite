@@ -28,55 +28,57 @@ body {
 
   font-family: Georgia, serif;
 
-  background: #fbf5ef;
+  background: #fffaf7;
 
-  color: #71545b;
+  color: #806779;
 
 }
 
 header {
 
-  background: #f1dce0;
+  background: linear-gradient(135deg, #f5dce5, #f4e9df);
 
   text-align: center;
 
-  padding: 55px 20px;
+  padding: 65px 20px;
 
 }
 
-header .flower {
+.flowers {
 
   font-size: 30px;
+
+  margin-bottom: 18px;
 
 }
 
 header h1 {
 
-  font-size: 42px;
+  font-size: 48px;
 
   font-weight: normal;
 
-  margin: 15px 0;
-
-  color: #865d69;
+  color: #986f87;
 
 }
 
 header p {
 
-  font-size: 16px;
+  margin-top: 18px;
 
-  letter-spacing: 2px;
+  letter-spacing: 4px;
+
+  font-size: 13px;
 
 }
 
 nav {
 
-  background: #fffaf6;
+  background: #f8edf0;
+
+  padding: 20px;
 
   text-align: center;
-
-  padding: 20px 10px;
 
   position: sticky;
 
@@ -84,155 +86,177 @@ nav {
 
   z-index: 10;
 
-  box-shadow: 0 3px 12px #e8d8d5;
-
 }
 
 nav a {
 
-  color: #805e66;
+  color: #806779;
 
   text-decoration: none;
 
   margin: 0 15px;
 
-  font-size: 14px;
+  transition: 0.3s;
 
 }
 
 nav a:hover {
 
-  color: #c18c9b;
-
-}
-
-.hero {
-
-  text-align: center;
-
-  padding: 95px 20px;
-
-  background: linear-gradient(#f7e8e9, #fbf5ef);
-
-}
-
-.hero .small {
-
-  font-size: 25px;
-
-  margin-bottom: 18px;
-
-}
-
-.hero h2 {
-
-  font-size: 38px;
-
-  font-weight: normal;
-
-  color: #946c77;
-
-  margin-bottom: 20px;
-
-}
-
-.hero p {
-
-  max-width: 600px;
-
-  margin: auto;
-
-  line-height: 2;
-
-  font-size: 17px;
+  color: #d47da7;
 
 }
 
 section {
 
-  max-width: 950px;
-
-  margin: auto;
-
-  padding: 65px 22px;
+  padding: 75px 20px;
 
   text-align: center;
 
 }
 
-.section-title {
+h2 {
 
-  font-size: 30px;
+  font-size: 34px;
 
   font-weight: normal;
 
-  color: #a57985;
+  color: #a47791;
 
-  margin-bottom: 28px;
+  margin-bottom: 25px;
+
+}
+
+section p {
+
+  max-width: 750px;
+
+  margin: auto;
+
+  line-height: 2;
+
+  font-size: 18px;
+
+}
+
+.flower {
+
+  font-size: 30px;
+
+  margin-bottom: 15px;
+
+}
+
+.cards {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 22px;
+
+  margin-top: 35px;
 
 }
 
 .card {
 
-  background: #fffdfb;
+  background: #f8e9ed;
 
-  padding: 32px;
+  padding: 30px;
 
-  margin: 20px auto;
+  border-radius: 20px;
 
-  border-radius: 22px;
+  width: 230px;
 
-  max-width: 700px;
+  box-shadow: 0 5px 18px #d9b8c433;
 
-  line-height: 2;
+  transition: 0.3s;
 
-  box-shadow: 0 6px 20px #eadbda;
+}
+
+.card:hover {
+
+  transform: translateY(-8px);
+
+  background: #f4dce6;
 
 }
 
 .card h3 {
 
-  color: #a57985;
+  margin-bottom: 12px;
 
-  font-size: 21px;
-
-  font-weight: normal;
-
-  margin-bottom: 10px;
+  color: #986f87;
 
 }
 
-.flower-decoration {
+button {
 
-  color: #c995a1;
+  background: #c990ad;
 
-  font-size: 25px;
+  color: white;
 
-  margin: 15px;
+  border: none;
+
+  padding: 14px 30px;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  margin-top: 25px;
+
+  transition: 0.3s;
+
+}
+
+button:hover {
+
+  background: #a76f8e;
+
+  transform: scale(1.05);
+
+}
+
+#about, #goals {
+
+  background: #f9f0eb;
 
 }
 
 footer {
 
-  background: #ead2d5;
+  background: #f3dfe6;
 
   text-align: center;
 
-  padding: 30px;
+  padding: 35px;
 
   line-height: 2;
 
-  color: #805e66;
-
 }
 
-@media(max-width:600px) {
+@media (max-width: 600px) {
 
-  header h1 {font-size: 32px;}
+  header h1 {
 
-  .hero h2 {font-size: 29px;}
+    font-size: 34px;
 
-  nav a {margin: 0 6px; font-size: 12px;}
+  }
+
+  nav a {
+
+    display: inline-block;
+
+    margin: 8px;
+
+    font-size: 14px;
+
+  }
 
 }
 
@@ -244,152 +268,174 @@ footer {
 
 <header>
 
-<div class="flower">✿ ❀ ✿</div>
+  <div class="flowers">🌸 ✿ 🌷</div>
 
-<h1>A Little World of Aya</h1>
+  <h1>A Little World of Aya</h1>
 
-<p>A PERSONAL SPACE FULL OF DREAMS & INSPIRATION</p>
+  <p>A PERSONAL SPACE FULL OF DREAMS & INSPIRATION</p>
 
 </header>
 
 <nav>
 
-<a href="#home">Home</a>
+  <a href="#home">Home</a>
 
-<a href="#about">About Me</a>
+  <a href="#about">About Me</a>
 
-<a href="#interests">Interests</a>
+  <a href="#interests">Interests</a>
 
-<a href="#goals">My Goals</a>
+  <a href="#goals">My Goals</a>
 
-<a href="#contact">Contact</a>
+  <a href="#contact">Contact</a>
 
 </nav>
 
-<div class="hero" id="home">
+<section id="home">
 
-<div class="small">🌷</div>
+  <div class="flower">🌷</div>
 
-<h2>Welcome to My Little World</h2>
+  <h2>Welcome to My Little World</h2>
 
-<p>
+  <p>
 
-A place where I share my thoughts, interests,
+    A place where I share my thoughts, interests,
 
-dreams and little moments of inspiration.
+    dreams and little moments of inspiration.
 
-Every day is a new opportunity to learn,
+    Every day is a new opportunity to learn,
 
-grow and become a better version of myself.
+    grow and become a better version of myself.
 
-</p>
+  </p>
 
-<div class="flower-decoration">✿ ❀ ✿</div>
+  <button onclick="document.getElementById('about').scrollIntoView()">
 
-</div>
+    Discover My World ♡
+
+  </button>
+
+  <div class="flowers">🌸 ✿ 🌸</div>
+
+</section>
 
 <section id="about">
 
-<h2 class="section-title">About Me</h2>
+  <div class="flower">🦋</div>
 
-<div class="card">
+  <h2>About Me</h2>
 
-<h3>A Little Introduction</h3>
+  <p>
 
-<p>
+    Hello! I'm Aya. I am a university student
 
-Hello! My name is Aya. I am a university student
+    who believes in beautiful beginnings,
 
-who enjoys learning, discovering new things
+    continuous learning and chasing dreams.
 
-and exploring creative ideas.
+    I love discovering new things and making
 
-I believe that every small step can lead
+    every experience meaningful.
 
-to something beautiful.
-
-</p>
-
-</div>
+  </p>
 
 </section>
 
 <section id="interests">
 
-<h2 class="section-title">My Interests</h2>
+  <div class="flower">🌼</div>
 
-<div class="card">
+  <h2>My Interests</h2>
 
-<h3>♡ Learning & Education</h3>
+  <div class="cards">
 
-<p>I love gaining knowledge and developing new skills.</p>
+    <div class="card">
 
-</div>
+      <h3>📸 Photography</h3>
 
-<div class="card">
+      <p>Capturing beautiful moments and memories.</p>
 
-<h3>♡ Volunteering</h3>
+    </div>
 
-<p>I enjoy helping others and making a positive difference.</p>
+    <div class="card">
 
-</div>
+      <h3>🎨 Creativity</h3>
 
-<div class="card">
+      <p>Exploring art, design and new ideas.</p>
 
-<h3>♡ Photography & Creativity</h3>
+    </div>
 
-<p>I love capturing beautiful moments and expressing ideas creatively.</p>
+    <div class="card">
 
-</div>
+      <h3>🤍 Volunteering</h3>
+
+      <p>Helping others and making a difference.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>📚 Learning</h3>
+
+      <p>Discovering knowledge and developing myself.</p>
+
+    </div>
+
+  </div>
 
 </section>
 
 <section id="goals">
 
-<h2 class="section-title">My Goals</h2>
+  <div class="flower">✨</div>
 
-<div class="card">
+  <h2>My Dreams & Goals</h2>
 
-<h3>Dream, Believe & Achieve</h3>
+  <p>
 
-<p>
+    My dream is to keep growing, achieve my goals,
 
-My goal is to keep learning, improve myself,
+    build a successful future and leave a positive
 
-explore new opportunities and build a future
+    impact wherever I go.
 
-filled with success and meaningful experiences.
+    I believe that every small step brings me
 
-</p>
+    closer to the person I want to become.
 
-</div>
+  </p>
 
 </section>
 
 <section id="contact">
 
-<h2 class="section-title">Get in Touch</h2>
+  <div class="flower">💌</div>
 
-<div class="card">
+  <h2>Let's Connect</h2>
 
-<h3>Thank You for Visiting!</h3>
+  <p>
 
-<p>
+    Thank you for visiting my little world.
 
-I am always happy to connect, share ideas
+    I hope you found something beautiful here!
 
-and discover new experiences.
+  </p>
 
-</p>
+  <button onclick="alert('Thank you for visiting my website! ♡')">
 
-<div class="flower-decoration">🌸 🌷 🌸</div>
+    Send Love ♡
 
-</div>
+  </button>
 
 </section>
 
 <footer>
 
-<p>Made with love ♡ by Aya</p>
+  <p>Made with ♡ by Aya</p>
 
-<p>© 2026 All Rights Reserved</p>
+  <p>🌸 Every little dream deserves a chance 🌸</p>
+
+</footer>
+
+</body>
+
+</html>
